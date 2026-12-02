@@ -13,7 +13,7 @@ Biblioteket tillåter högst ett aktivt lån per exemplar. Lånetiden ska vara e
 
 ## Kom igång
 
-Packa upp ZIP-filen och öppna mappen `databehandling-dag10-testning` i VS Code. Kör från mappen där `requirements.txt` ligger. Du behöver Python 3.11 eller senare.
+Kör från mappen där `requirements.txt` ligger. Du behöver Python 3.11 eller senare.
 
 **Windows med Git Bash**
 
